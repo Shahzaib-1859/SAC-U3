@@ -1,0 +1,6 @@
+patient_name,alert_type,date,notes
+Jane Smith,Low SpO2,29-01-26,SpO2 dropped below 94%
+Ali Khan,High Heart Rate,29-01-26,Heart rate exceeded 120 bpm
+John Adam,Irregular Rhythm,29-01-26,Detected arrhythmia
+Sarah Lee,Low SpO2,29-01-26,SpO2 dropped below 96%
+Michael Tan,High Heart Rate,29-01-26,Heart rate exceeded 125 bpm
